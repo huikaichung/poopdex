@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "PoopDex",
+    "slug": "poopdex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f0f1a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.selfkit.poopdex",
+      "infoPlist": {
+        "NSCameraUsageDescription": "PoopDex needs camera access to analyze your poop and track your gut health.",
+        "NSPhotoLibraryUsageDescription": "PoopDex needs photo library access to analyze poop photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f0f1a"
+      },
+      "package": "com.selfkit.poopdex",
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "PoopDex needs camera access to analyze your poop."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "PoopDex needs photo library access to analyze poop photos."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
